@@ -9,4 +9,4 @@ Usage
 Run the Python implementation to perform clustering experiments.
 
 Citation
-Citation information will be provided after publication.
+If you use this code in your research, please cite the associated paper.
